@@ -1,7 +1,3 @@
-Welcome to the TalkControl wiki!
-
-You'll find here latest news about the project.
-
 # July 21th, 2020
 
 - v0.4.1 released!
